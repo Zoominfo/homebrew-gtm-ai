@@ -1,22 +1,22 @@
 class GtmAiCli < Formula
   desc "ZoomInfo CLI for searching people, companies, and more"
   homepage "https://github.com/Zoominfo/gtm-ai-cli"
-  version "2.3.0"
+  version "2.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Zoominfo/gtm-ai-cli/releases/download/v#{version}/gtm-macos-arm64"
-      sha256 "241ecff85b5ed690521a6a903d4523258a56baaa5a97f0efd23b4fcebbc4c372"
+      sha256 "1c8308832828972666547b4e0812958887052f7cc6f87da8576ab92f9ed59cf0"
     else
       url "https://github.com/Zoominfo/gtm-ai-cli/releases/download/v#{version}/gtm-macos-x64"
-      sha256 "2c4bd60f97f31076f0547f6b139bcc3024b8eaedc500f86a49402db9b83416f0"
+      sha256 "004b52bcfcc5954d4b64bac59d3ba5fda5feaee2d7d92760fdf4e63bee42d24d"
     end
   end
 
   on_linux do
     url "https://github.com/Zoominfo/gtm-ai-cli/releases/download/v#{version}/gtm-linux-x64"
-    sha256 "68671e01ae97e0c1e9213964b58e56bd633db42bd58208a7e1aee7ffa3a9f627"
+    sha256 "72d3d6f55e9d1c8ebe49b5ad09a2ee7c84b2a3b58bfa20ea1739dd2fd2f200ab"
   end
 
   def install
